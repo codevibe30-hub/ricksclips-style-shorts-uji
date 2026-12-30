@@ -1,0 +1,52 @@
+name: render
+on:
+  workflow_dispatch:
+jobs:
+  chunk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {i: 0, from: 0, to: 90}
+          - {i: 1, from: 91, to: 181}
+          - {i: 2, from: 182, to: 272}
+          - {i: 3, from: 273, to: 363}
+          - {i: 4, from: 364, to: 454}
+          - {i: 5, from: 455, to: 545}
+          - {i: 6, from: 546, to: 636}
+          - {i: 7, from: 637, to: 727}
+          - {i: 8, from: 728, to: 818}
+          - {i: 9, from: 819, to: 909}
+          - {i: 10, from: 910, to: 1000}
+          - {i: 11, from: 1001, to: 1091}
+          - {i: 12, from: 1092, to: 1182}
+          - {i: 13, from: 1183, to: 1273}
+          - {i: 14, from: 1274, to: 1364}
+          - {i: 15, from: 1365, to: 1455}
+          - {i: 16, from: 1456, to: 1546}
+          - {i: 17, from: 1547, to: 1637}
+          - {i: 18, from: 1638, to: 1728}
+          - {i: 19, from: 1729, to: 1803}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: chromium deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 > /dev/null
+      - run: npm ci --no-audit --no-fund
+      - name: render chunk
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts BaksoRaksasa out/chunk-${{ matrix.i }}.mp4 --frames=${{ matrix.from }}-${{ matrix.to }} --concurrency=4 --codec=h264 --crf=17 --pixel-format=yuv420p
+          ls -lh out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.i }}
+          path: out/chunk-${{ matrix.i }}.mp4
+          if-no-files-found: error

@@ -1,0 +1,763 @@
+{
+ "sentences": [
+  {
+   "i": 0,
+   "scene": 0,
+   "text": "Di kampung Sukamaju, Joko jualan bakso keliling tiap pagi.",
+   "start": 0.221,
+   "dur": 3.752,
+   "words": [
+    {
+     "w": "Di",
+     "start": 0.221,
+     "end": 0.435
+    },
+    {
+     "w": "kampung",
+     "start": 0.435,
+     "end": 0.953
+    },
+    {
+     "w": "Sukamaju",
+     "start": 0.953,
+     "end": 1.533
+    },
+    {
+     "w": "Joko",
+     "start": 1.533,
+     "end": 1.868
+    },
+    {
+     "w": "jualan",
+     "start": 1.868,
+     "end": 2.327
+    },
+    {
+     "w": "bakso",
+     "start": 2.327,
+     "end": 2.723
+    },
+    {
+     "w": "keliling",
+     "start": 2.723,
+     "end": 3.303
+    },
+    {
+     "w": "tiap",
+     "start": 3.303,
+     "end": 3.638
+    },
+    {
+     "w": "pagi",
+     "start": 3.638,
+     "end": 3.973
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "scene": 0,
+   "text": "Gerobaknya bunyi ting ting, anak-anak langsung lari keluar rumah.",
+   "start": 4.08,
+   "dur": 3.752,
+   "words": [
+    {
+     "w": "Gerobaknya",
+     "start": 4.08,
+     "end": 4.71
+    },
+    {
+     "w": "bunyi",
+     "start": 4.71,
+     "end": 5.065
+    },
+    {
+     "w": "ting",
+     "start": 5.065,
+     "end": 5.367
+    },
+    {
+     "w": "ting",
+     "start": 5.367,
+     "end": 5.668
+    },
+    {
+     "w": "anak-anak",
+     "start": 5.668,
+     "end": 6.243
+    },
+    {
+     "w": "langsung",
+     "start": 6.243,
+     "end": 6.764
+    },
+    {
+     "w": "lari",
+     "start": 6.764,
+     "end": 7.065
+    },
+    {
+     "w": "keluar",
+     "start": 7.065,
+     "end": 7.476
+    },
+    {
+     "w": "rumah",
+     "start": 7.476,
+     "end": 7.832
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "scene": 1,
+   "text": "Tapi pagi itu, bakso terakhir di pancinya bergerak sendiri.",
+   "start": 7.938,
+   "dur": 4.381,
+   "words": [
+    {
+     "w": "Tapi",
+     "start": 7.938,
+     "end": 8.324
+    },
+    {
+     "w": "pagi",
+     "start": 8.324,
+     "end": 8.709
+    },
+    {
+     "w": "itu",
+     "start": 8.709,
+     "end": 9.025
+    },
+    {
+     "w": "bakso",
+     "start": 9.025,
+     "end": 9.48
+    },
+    {
+     "w": "terakhir",
+     "start": 9.48,
+     "end": 10.146
+    },
+    {
+     "w": "di",
+     "start": 10.146,
+     "end": 10.391
+    },
+    {
+     "w": "pancinya",
+     "start": 10.391,
+     "end": 11.057
+    },
+    {
+     "w": "bergerak",
+     "start": 11.057,
+     "end": 11.723
+    },
+    {
+     "w": "sendiri",
+     "start": 11.723,
+     "end": 12.319
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "scene": 1,
+   "text": "Makin Joko menatap, makin besar baksonya, sampai sebesar galon air!",
+   "start": 12.425,
+   "dur": 5.0,
+   "words": [
+    {
+     "w": "Makin",
+     "start": 12.425,
+     "end": 12.889
+    },
+    {
+     "w": "Joko",
+     "start": 12.889,
+     "end": 13.282
+    },
+    {
+     "w": "menatap",
+     "start": 13.282,
+     "end": 13.889
+    },
+    {
+     "w": "makin",
+     "start": 13.889,
+     "end": 14.353
+    },
+    {
+     "w": "besar",
+     "start": 14.353,
+     "end": 14.818
+    },
+    {
+     "w": "baksonya",
+     "start": 14.818,
+     "end": 15.496
+    },
+    {
+     "w": "sampai",
+     "start": 15.496,
+     "end": 16.032
+    },
+    {
+     "w": "sebesar",
+     "start": 16.032,
+     "end": 16.639
+    },
+    {
+     "w": "galon",
+     "start": 16.639,
+     "end": 17.104
+    },
+    {
+     "w": "air",
+     "start": 17.104,
+     "end": 17.425
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "scene": 1,
+   "text": "Joko cubit pipinya sendiri. Sakit. Berarti ini beneran!",
+   "start": 17.531,
+   "dur": 4.363,
+   "words": [
+    {
+     "w": "Joko",
+     "start": 17.531,
+     "end": 17.952
+    },
+    {
+     "w": "cubit",
+     "start": 17.952,
+     "end": 18.45
+    },
+    {
+     "w": "pipinya",
+     "start": 18.45,
+     "end": 19.1
+    },
+    {
+     "w": "sendiri",
+     "start": 19.1,
+     "end": 19.75
+    },
+    {
+     "w": "Sakit",
+     "start": 19.75,
+     "end": 20.248
+    },
+    {
+     "w": "Berarti",
+     "start": 20.248,
+     "end": 20.899
+    },
+    {
+     "w": "ini",
+     "start": 20.899,
+     "end": 21.243
+    },
+    {
+     "w": "beneran",
+     "start": 21.243,
+     "end": 21.894
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "scene": 2,
+   "text": "Joko lari, dan bakso raksasa itu menggelinding mengejarnya melewati pasar.",
+   "start": 22.0,
+   "dur": 4.858,
+   "words": [
+    {
+     "w": "Joko",
+     "start": 22.0,
+     "end": 22.342
+    },
+    {
+     "w": "lari",
+     "start": 22.342,
+     "end": 22.685
+    },
+    {
+     "w": "dan",
+     "start": 22.685,
+     "end": 22.965
+    },
+    {
+     "w": "bakso",
+     "start": 22.965,
+     "end": 23.37
+    },
+    {
+     "w": "raksasa",
+     "start": 23.37,
+     "end": 23.9
+    },
+    {
+     "w": "itu",
+     "start": 23.9,
+     "end": 24.18
+    },
+    {
+     "w": "menggelinding",
+     "start": 24.18,
+     "end": 25.083
+    },
+    {
+     "w": "mengejarnya",
+     "start": 25.083,
+     "end": 25.862
+    },
+    {
+     "w": "melewati",
+     "start": 25.862,
+     "end": 26.454
+    },
+    {
+     "w": "pasar",
+     "start": 26.454,
+     "end": 26.858
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "scene": 2,
+   "text": "Ibu-ibu berteriak, ayam beterbangan, Pak RT jatuh ke tumpukan kerupuk.",
+   "start": 26.965,
+   "dur": 4.381,
+   "words": [
+    {
+     "w": "Ibu-ibu",
+     "start": 26.965,
+     "end": 27.474
+    },
+    {
+     "w": "berteriak",
+     "start": 27.474,
+     "end": 28.104
+    },
+    {
+     "w": "ayam",
+     "start": 28.104,
+     "end": 28.435
+    },
+    {
+     "w": "beterbangan",
+     "start": 28.435,
+     "end": 29.185
+    },
+    {
+     "w": "Pak",
+     "start": 29.185,
+     "end": 29.455
+    },
+    {
+     "w": "RT",
+     "start": 29.455,
+     "end": 29.665
+    },
+    {
+     "w": "jatuh",
+     "start": 29.665,
+     "end": 30.055
+    },
+    {
+     "w": "ke",
+     "start": 30.055,
+     "end": 30.265
+    },
+    {
+     "w": "tumpukan",
+     "start": 30.265,
+     "end": 30.835
+    },
+    {
+     "w": "kerupuk",
+     "start": 30.835,
+     "end": 31.345
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "scene": 3,
+   "text": "Di jembatan sungai, bakso itu memantul seperti bola karet raksasa.",
+   "start": 31.451,
+   "dur": 4.088,
+   "words": [
+    {
+     "w": "Di",
+     "start": 31.451,
+     "end": 31.656
+    },
+    {
+     "w": "jembatan",
+     "start": 31.656,
+     "end": 32.211
+    },
+    {
+     "w": "sungai",
+     "start": 32.211,
+     "end": 32.649
+    },
+    {
+     "w": "bakso",
+     "start": 32.649,
+     "end": 33.028
+    },
+    {
+     "w": "itu",
+     "start": 33.028,
+     "end": 33.291
+    },
+    {
+     "w": "memantul",
+     "start": 33.291,
+     "end": 33.846
+    },
+    {
+     "w": "seperti",
+     "start": 33.846,
+     "end": 34.342
+    },
+    {
+     "w": "bola",
+     "start": 34.342,
+     "end": 34.664
+    },
+    {
+     "w": "karet",
+     "start": 34.664,
+     "end": 35.043
+    },
+    {
+     "w": "raksasa",
+     "start": 35.043,
+     "end": 35.54
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "scene": 3,
+   "text": "Joko berteriak, berhenti! Ini bakso, bukan utang!",
+   "start": 35.646,
+   "dur": 3.982,
+   "words": [
+    {
+     "w": "Joko",
+     "start": 35.646,
+     "end": 36.088
+    },
+    {
+     "w": "berteriak",
+     "start": 36.088,
+     "end": 36.934
+    },
+    {
+     "w": "berhenti",
+     "start": 36.934,
+     "end": 37.697
+    },
+    {
+     "w": "Ini",
+     "start": 37.697,
+     "end": 38.059
+    },
+    {
+     "w": "bakso",
+     "start": 38.059,
+     "end": 38.582
+    },
+    {
+     "w": "bukan",
+     "start": 38.582,
+     "end": 39.105
+    },
+    {
+     "w": "utang",
+     "start": 39.105,
+     "end": 39.628
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "scene": 4,
+   "text": "Anehnya, bakso itu berhenti tepat di tengah lapangan voli.",
+   "start": 39.735,
+   "dur": 3.726,
+   "words": [
+    {
+     "w": "Anehnya",
+     "start": 39.735,
+     "end": 40.25
+    },
+    {
+     "w": "bakso",
+     "start": 40.25,
+     "end": 40.643
+    },
+    {
+     "w": "itu",
+     "start": 40.643,
+     "end": 40.916
+    },
+    {
+     "w": "berhenti",
+     "start": 40.916,
+     "end": 41.491
+    },
+    {
+     "w": "tepat",
+     "start": 41.491,
+     "end": 41.885
+    },
+    {
+     "w": "di",
+     "start": 41.885,
+     "end": 42.097
+    },
+    {
+     "w": "tengah",
+     "start": 42.097,
+     "end": 42.551
+    },
+    {
+     "w": "lapangan",
+     "start": 42.551,
+     "end": 43.127
+    },
+    {
+     "w": "voli",
+     "start": 43.127,
+     "end": 43.46
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "scene": 4,
+   "text": "Warga malah memainkannya, satu kampung tertawa sampai sore.",
+   "start": 43.566,
+   "dur": 3.779,
+   "words": [
+    {
+     "w": "Warga",
+     "start": 43.566,
+     "end": 43.963
+    },
+    {
+     "w": "malah",
+     "start": 43.963,
+     "end": 44.358
+    },
+    {
+     "w": "memainkannya",
+     "start": 44.358,
+     "end": 45.181
+    },
+    {
+     "w": "satu",
+     "start": 45.181,
+     "end": 45.517
+    },
+    {
+     "w": "kampung",
+     "start": 45.517,
+     "end": 46.035
+    },
+    {
+     "w": "tertawa",
+     "start": 46.035,
+     "end": 46.553
+    },
+    {
+     "w": "sampai",
+     "start": 46.553,
+     "end": 47.01
+    },
+    {
+     "w": "sore",
+     "start": 47.01,
+     "end": 47.345
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "scene": 5,
+   "text": "Malamnya, Joko membagi bakso raksasa itu ke semua tetangga.",
+   "start": 47.451,
+   "dur": 3.708,
+   "words": [
+    {
+     "w": "Malamnya",
+     "start": 47.451,
+     "end": 48.015
+    },
+    {
+     "w": "Joko",
+     "start": 48.015,
+     "end": 48.342
+    },
+    {
+     "w": "membagi",
+     "start": 48.342,
+     "end": 48.845
+    },
+    {
+     "w": "bakso",
+     "start": 48.845,
+     "end": 49.231
+    },
+    {
+     "w": "raksasa",
+     "start": 49.231,
+     "end": 49.735
+    },
+    {
+     "w": "itu",
+     "start": 49.735,
+     "end": 50.003
+    },
+    {
+     "w": "ke",
+     "start": 50.003,
+     "end": 50.21
+    },
+    {
+     "w": "semua",
+     "start": 50.21,
+     "end": 50.596
+    },
+    {
+     "w": "tetangga",
+     "start": 50.596,
+     "end": 51.159
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "scene": 5,
+   "text": "Sejak hari itu, gerobak Joko selalu habis sebelum jam sembilan.",
+   "start": 51.265,
+   "dur": 4.177,
+   "words": [
+    {
+     "w": "Sejak",
+     "start": 51.265,
+     "end": 51.671
+    },
+    {
+     "w": "hari",
+     "start": 51.671,
+     "end": 52.013
+    },
+    {
+     "w": "itu",
+     "start": 52.013,
+     "end": 52.294
+    },
+    {
+     "w": "gerobak",
+     "start": 52.294,
+     "end": 52.824
+    },
+    {
+     "w": "Joko",
+     "start": 52.824,
+     "end": 53.167
+    },
+    {
+     "w": "selalu",
+     "start": 53.167,
+     "end": 53.635
+    },
+    {
+     "w": "habis",
+     "start": 53.635,
+     "end": 54.04
+    },
+    {
+     "w": "sebelum",
+     "start": 54.04,
+     "end": 54.57
+    },
+    {
+     "w": "jam",
+     "start": 54.57,
+     "end": 54.85
+    },
+    {
+     "w": "sembilan",
+     "start": 54.85,
+     "end": 55.442
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "scene": 0,
+   "text": "Karena bakso yang mengejar penjualnya, ternyata membawa rezeki.",
+   "start": 55.549,
+   "dur": 3.956,
+   "words": [
+    {
+     "w": "Karena",
+     "start": 55.549,
+     "end": 55.998
+    },
+    {
+     "w": "bakso",
+     "start": 55.998,
+     "end": 56.388
+    },
+    {
+     "w": "yang",
+     "start": 56.388,
+     "end": 56.718
+    },
+    {
+     "w": "mengejar",
+     "start": 56.718,
+     "end": 57.287
+    },
+    {
+     "w": "penjualnya",
+     "start": 57.287,
+     "end": 57.976
+    },
+    {
+     "w": "ternyata",
+     "start": 57.976,
+     "end": 58.545
+    },
+    {
+     "w": "membawa",
+     "start": 58.545,
+     "end": 59.055
+    },
+    {
+     "w": "rezeki",
+     "start": 59.055,
+     "end": 59.504
+    }
+   ]
+  }
+ ],
+ "total": 60.142,
+ "frames": 1804,
+ "atempo": 1.13
+}
