@@ -257,7 +257,7 @@ const Captions: React.FC = () => {
   return (
     <div style={{
       position: "absolute", left: 40, right: 40, bottom: 235, display: "flex", flexWrap: "wrap",
-      justifyContent: "center", gap: "6px 14px", fontFamily: "Montserrat, Arial, sans-serif",
+      justifyContent: "center", gap: "8px 24px", fontFamily: "Montserrat, Arial, sans-serif",
       fontWeight: 800, fontSize: 57, lineHeight: 1.18, textAlign: "center",
     }}>
       {sent.words.map((w, i) => {
@@ -266,7 +266,7 @@ const Captions: React.FC = () => {
         return (
           <span key={i} style={{
             color: active ? "#ffd23e" : "#ffffff",
-            transform: active ? "scale(1.13)" : "scale(1)",
+            transform: active ? "scale(1.07)" : "scale(1)",
             opacity: spoken || active ? 1 : 0.88,
             textShadow: "0 3px 0 #2b1b24, 3px 0 0 #2b1b24, -3px 0 0 #2b1b24, 0 -3px 0 #2b1b24, 0 8px 22px rgba(0,0,0,0.55)",
           }}>{w.w}</span>
