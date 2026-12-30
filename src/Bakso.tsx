@@ -236,7 +236,7 @@ const Scene: React.FC = () => {
   const frame = useCurrentFrame();
   const { scene, camera, gl, advance } = useThree();
   const W = useMemo(makeWorld, []);
-  const [h] = useState(() => delayRender("font"));
+  const [h] = useState(() => delayRender("font", {timeoutInMilliseconds: 170000}));
   useEffect(() => {
     const font = new FontFace("Montserrat", `url(${staticFile("final/Montserrat[wght].ttf")})`, { weight: "100 900" });
     font.load().then((f) => { (document.fonts as unknown as { add: (x: FontFace) => void }).add(f); advance(performance.now()); continueRender(h); })

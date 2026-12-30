@@ -43,7 +43,7 @@ jobs:
       - name: render chunk
         run: |
           mkdir -p out
-          npx remotion render src/index.ts BaksoRaksasa out/chunk-${{ matrix.i }}.mp4 --frames=${{ matrix.from }}-${{ matrix.to }} --concurrency=4 --codec=h264 --crf=17 --pixel-format=yuv420p
+          npx remotion render src/index.ts BaksoRaksasa out/chunk-${{ matrix.i }}.mp4 --frames=${{ matrix.from }}-${{ matrix.to }} --concurrency=4 --timeout=180000 --codec=h264 --crf=17 --pixel-format=yuv420p
           ls -lh out/
       - uses: actions/upload-artifact@v4
         with:
